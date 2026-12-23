@@ -1,20 +1,61 @@
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-(CC BY-NC-SA 4.0 · 署名-非商业性使用-相同方式共享 4.0 国际许可协议)
+========================================================================
+AI Design Interview Studio · 双轨版权与开源许可协议 (Dual-Track License)
+Copyright (c) 2026 Youni讲AI (@laobaibaiya-alt)
+========================================================================
+
+本仓库由「原创模拟题库与教学图文资产」与「纯前端离线交互框架代码」两部分组成，
+为同时保护原创知识资产不被商业盗卖并遵循开源软件社区规范，采用业内标准的双轨分项授权：
+
+------------------------------------------------------------------------
+第一部分：原创题库文本、口播参考答案、语境词解、文档与视觉配图
+适用协议：Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+        （CC BY-NC-SA 4.0 · 署名-非商业性使用-相同方式共享 4.0 国际许可协议）
+------------------------------------------------------------------------
+适用范围：
+- `docs/` 目录下全部 Markdown 模拟题库、考核维度拆解与指南文档；
+- `index.html` 内嵌 `BUNDLE` 数据对象中的全部 136 道原创模拟题、评分红线、三步开口导图、
+  第一人称口播参考话术、424 条语境专业词白话说明、连环追问及能力/作品集指南文本；
+- `assets/` 目录下的说明图解与内嵌的 3D 视觉插画资产。
+
+您被允许自由地：
+1. 共享（Share） — 在任何媒介以任何形式复制、离线学习与非商业性分享本作品；
+2. 演绎（Adapt） — 基于非商业学习目的修改、转换或二次创作。
+
+惟须遵守下列条件：
+1. 署名（Attribution） — 必须清晰保留原作者「Youni讲AI (@laobaibaiya-alt)」署名及原仓库链接；
+2. 非商业性使用（NonCommercial） — 未经作者书面授权，任何商业培训机构、付费刷题软件/小程序、
+   付费社群或个人均不得将上述题库与文档内容用于付费课程售卖、商业引流变现或付费资料包倒卖；
+3. 相同方式共享（ShareAlike） — 若基于上述内容进行非商业性演绎分发，须采用相同的 CC BY-NC-SA 4.0 协议。
+
+完整法律条款全文：https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+------------------------------------------------------------------------
+第二部分：纯前端离线交互框架代码（HTML / CSS / JavaScript / SVG 空壳引擎）
+适用协议：MIT License
+------------------------------------------------------------------------
+适用范围：
+- 剥离上述第一部分题库数据与配图资产后的纯前端单页出题器、计时秒表、模糊遮罩试答、
+  闪卡翻转、实景聚光灯新手引导及本地 `localStorage` 状态管理代码。
+
+MIT License
 
 Copyright (c) 2026 Youni讲AI (@laobaibaiya-alt)
 
-========================================================================
-简体中文摘要说明（方便阅读，完整法律文本以 Creative Commons 官方条款为准）：
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software framework code (excluding the CC BY-NC-SA 4.0 licensed question
+bank dataset and documentation assets), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software framework code, and to
+permit persons to whom the Software is furnished to do so, subject to the following
+conditions:
 
-您可以自由地：
-1. 共享（Share） — 在任何媒介以任何形式复制、发行本作品；
-2. 演绎（Adapt） — 修改、转换或以本作品为基础进行二次创作。
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-惟须遵守下列条件：
-1. 署名（Attribution） — 您必须给出适当的署名（标明原作者「Youni讲AI」及原 GitHub 仓库链接），提供指向本许可协议的链接，同时标明是否对原始作品作了修改。
-2. 非商业性使用（NonCommercial） — 您不得将本作品（含 136 道原创题库、口播参考答案、语境专业词白话解及互动页面）用于任何商业目的（包括但不限于商业培训课程售卖、付费刷题软件/小程序收费、付费资料包倒卖等）。
-3. 相同方式共享（ShareAlike） — 如果您再混合、转换或者基于本作品进行创作，您必须基于与原先许可协议相同的许可协议分发您贡献的作品。
-
-Official License Text:
-https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
-========================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
