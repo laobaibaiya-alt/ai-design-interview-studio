@@ -47,7 +47,7 @@
 
 ### 方式 A：不会写代码的设计师 / 求职者（下载压缩包 → 双击即开）
 1. **第 1 步（下载离线包）**：
-   - 直接点击右侧 **[Releases 发行版](https://github.com/laobaibaiya-alt/ai-design-interview-studio/releases/latest)** 下载单文件 `AI设计岗模拟面试台_单文件双击即用.html` 或完整包 `AI设计岗模拟面试台_本地双击版_v1.0.0.zip`；
+   - 直接点击右侧 **[Releases 发行版](https://github.com/laobaibaiya-alt/ai-design-interview-studio/releases/latest)** 下载单文件 `ai-design-interview-studio-standalone.html`（单文件双击即用版）或完整包 `ai-design-interview-studio-v1.0.0.zip`（本地离线完整包）；
    - 或者点击本页面右上角绿色 **`<> Code`** 按钮 → 选择 **`Download ZIP`**。
 2. **第 2 步（解压到固定文件夹）**：
    - 将下载的 `.zip` 解压到电脑桌面或常用学习文件夹（**建议固定放在同一路径，解压出来再双击打开**，这样浏览器能长期记住你的刷题进度）。
